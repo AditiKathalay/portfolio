@@ -46,9 +46,33 @@
 				<div class="absolute top-2 left-[-8px] h-4 w-4 bg-primary"></div>
 				<span class="font-label-sm text-label-sm text-primary uppercase">June 2024 — Present</span>
 				<h3 class="mt-1 font-headline-md text-headline-md">Manager, AI Engineer</h3>
-				<p class="font-label-md text-on-surface-variant">L&T Financial Services <span class="text-gray-500">| Mumbai/Pune</span>  </p>
+				<p class="font-label-md text-on-surface-variant">L&T Financial Services <span class="text-gray-500">| Mumbai/Pune</span></p>
+
 				<p class="mt-4 max-w-2xl font-body-md">
-					• Owned the end to end development of <span class="font-bold">L&T Finance’s flagship Agentic AI underwriting projects, Helios</span>, from architecture and coding to infrastructure, deployment, monitoring, business integration, and subsequent enhancements. Helios includes SME Triangulation, PL Bureau Analyzer, HL FSA, built using Gemini, LangGraph, and tool calling.
+					• Owned, architected, and led the end-to-end development and deployment of <span class="font-bold">L&T Finance's flagship Agentic AI underwriting platform, Helios</span>, driving everything from solution architecture and engineering to infrastructure, production deployment, monitoring, business integration, and continuous enhancements. Built capabilities including SME Triangulation, PL Bureau Analyzer, and HL FSA using Gemini, LangGraph, and tool calling.
+				</p>
+
+				<p class="mt-0.5 max-w-2xl font-body-md">
+					• Drove a <span class="font-bold">70% reduction in Credit Turnaround Time (TAT)</span> and achieved <span class="font-bold">100% adoption</span>, accelerating credit assessment and streamlining underwriting operations.
+				</p>
+
+
+				<p class="mt-0.5 max-w-2xl font-body-md">
+					• Currently architecting and driving <span class="font-bold">Helios CAM</span>, a unified Agentic AI solution for SME lending that integrates bureau analysis, deduplication, and multi-GST analysis into a single underwriting workflow.
+				</p>
+
+				<p class="mt-0.5 max-w-2xl font-body-md">
+					• Designed and developed <span class="font-bold">ML to MLAP Cross-Sell</span>, leveraging property attributes, geolocation intelligence, and property imagery to identify potential cross-sell and top-up lending opportunities.
+				</p>
+
+				<p class="mt-0.5 max-w-2xl font-body-md">
+					• Conceptualized and built a <span class="font-bold">Lifestyle Index Rating model</span> to assess housing quality, delivering the complete AI solution across frontend, backend, and APIs. The solution was showcased at <span class="font-bold">RAISE 2024</span>.
+				</p>
+				</div>
+
+				<!-- <p class="font-label-md text-on-surface-variant">L&T Financial Services <span class="text-gray-500">| Mumbai/Pune</span>  </p>
+				<p class="mt-4 max-w-2xl font-body-md">
+					• Owned the end to end development of <span class="font-bold">L&T Finance’s flagship Agentic AI underwriting project, Helios</span>, from architecture and coding to infrastructure, deployment, monitoring, business integration, and subsequent enhancements. Helios includes SME Triangulation, PL Bureau Analyzer, HL FSA, built using Gemini, LangGraph, and tool calling.
 				</p>
 				<p class="mt-0.5 max-w-2xl font-body-md">
 					• Currently working on <span class="font-bold">Helios CAM</span>, a one stop Agentic AI solution bringing together bureau, dedupe, and multi GST analysis for SME lending.
@@ -59,7 +83,7 @@
 				<p class="mt-0.5 max-w-2xl font-body-md">
 					• Built a <span class="font-bold">Lifestyle Index Rating</span> model to assess housing quality, delivering the complete AI solution across frontend, backend, and APIs; showcased at <span class="font-bold">RAISE 2024</span>.
 				</p>
-			</div>
+			</div> -->
 			<!-- Entry 2 -->
 			<div class="relative pl-10">
 				<div class="absolute top-2 left-[-8px] h-4 w-4 bg-primary"></div>

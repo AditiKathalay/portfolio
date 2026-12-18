@@ -12,8 +12,8 @@
         <div class="text-label-md font-headline-md font-bold text-text-main">Aditi Kathalay</div>
         <div class="hidden md:flex gap-gutter items-center">
         <a class:text-primary={navigation.activeSection === 'hero'} class="text-text-main hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#about">About</a>
-        <a class:text-primary={navigation.activeSection === 'projects'} class="text-text-main hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#projects">Projects</a>
         <a class:text-primary={navigation.activeSection === 'experience'} class="text-text-main hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#experience">Experience</a>
+        <a class:text-primary={navigation.activeSection === 'projects'} class="text-text-main hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#projects">Projects</a>
         <a class:text-primary={navigation.activeSection === 'skills'} class="text-text-main hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#skills">Skills</a>
         <a class:text-primary={navigation.activeSection === 'contacts'} class="text-text-main hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#contact">Contact</a>
         </div>
