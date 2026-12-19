@@ -15,7 +15,7 @@ export const GET: RequestHandler = () => {
 	return new Response(null, {
 		status: 302,
 		headers: {
-			Location: '/Aditi_Kathalay_Resume_4.pdf'
+			Location: '/Aditi_Kathalay_Resume_5.pdf'
 		}
 	});
 };
