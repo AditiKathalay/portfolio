@@ -151,7 +151,7 @@
 
         <div class="flex items-center justify-between mb-5">
             <p class="font-label-sm uppercase tracking-widest text-on-surface-variant">
-                Selected Impact
+                Selected Impact at L&T Financial Services
             </p>
             <p class="font-label-sm text-on-surface-variant">
                 Building AI. Delivering outcomes.
@@ -196,13 +196,13 @@
                 </div>
 
                 <p class="font-body-sm text-on-surface-variant mt-2">
-                    HELIOS
+                    PROJECT HELIOS
                 </p>
             </div>
 
             <!-- HELIOS CAM -->
             <div class="border-l-2 border-border-subtle pl-4">
-                <p class="font-display-xl text-4xl font-bold">
+                <p class="font-display-xl text-primary text-4xl font-bold">
                     3-in-1
                 </p>
                 <p class="font-label-md font-bold mt-1">
@@ -215,7 +215,7 @@
 
             <!-- CROSS SELL -->
             <div class="border-l-2 border-border-subtle pl-4">
-                <p class="font-display-xl text-3xl font-bold">
+                <p class="font-display-xl text-primary text-4xl font-bold">
                     ML → MLAP
                 </p>
                 <p class="font-label-md font-bold mt-1">
@@ -228,11 +228,11 @@
 
             <!-- LIFESTYLE INDEX -->
             <div class="border-l-2 border-border-subtle pl-4">
-                <p class="font-display-xl text-3xl font-bold">
-                    RAISE '24
+                <p class="font-display-xl text-primary text-4xl font-bold">
+                    Lifestyle Index Rating
                 </p>
                 <p class="font-label-md font-bold mt-1">
-                    Lifestyle Index Rating
+                    PRESENTED AT RAISE '24
                 </p>
                 <p class="font-body-sm text-on-surface-variant mt-1">
                     AI-powered Housing Assessment
